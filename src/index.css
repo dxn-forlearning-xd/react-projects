@@ -1,4 +1,11 @@
-* {
-  background-color: rgb(68, 68, 68);
+body {
+  background-color: rgb(49, 49, 49);
   color: white;
+}
+
+button {
+  border-radius: 5px;
+  padding: 10px;
+  text-align: start;
+  cursor: pointer;
 }
